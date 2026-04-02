@@ -1,0 +1,93 @@
+{
+  "id": "home",
+  "title": "Home",
+  "root": {
+    "id": "home_root",
+    "type": "column",
+    "modifiers": [
+      { "type": "padding", "value": "16" },
+      { "type": "fillMaxSize" }
+    ],
+    "children": [
+      {
+        "id": "title_text",
+        "type": "text",
+        "props": {
+          "text": "Compose Server-Driven UI"
+        }
+      },
+      {
+        "id": "subtitle_text",
+        "type": "text",
+        "props": {
+          "text": "Render Compose screens from JSON and inspect runtime metrics."
+        },
+        "modifiers": [
+          { "type": "paddingTop", "value": "8" }
+        ]
+      },
+      {
+        "id": "name_input",
+        "type": "textField",
+        "props": {
+          "label": "Your name",
+          "valueKey": "name"
+        },
+        "modifiers": [
+          { "type": "paddingTop", "value": "16" },
+          { "type": "fillMaxWidth" }
+        ]
+      },
+      {
+        "id": "name_preview_text",
+        "type": "text",
+        "props": {
+          "text": "Hello {{name}}"
+        },
+        "modifiers": [
+          { "type": "paddingTop", "value": "12" }
+        ]
+      },
+      {
+        "id": "space_after_input",
+        "type": "spacer",
+        "props": {
+          "height": "16"
+        }
+      },
+      {
+        "id": "lazy_demo_button",
+        "type": "button",
+        "props": {
+          "text": "Open Lazy Demo"
+        },
+        "modifiers": [
+          { "type": "fillMaxWidth" }
+        ],
+        "actions": [
+          { "type": "navigate", "target": "lazy_demo" }
+        ]
+      },
+      {
+        "id": "space_between_buttons",
+        "type": "spacer",
+        "props": {
+          "height": "12"
+        }
+      },
+      {
+        "id": "components_demo_button",
+        "type": "button",
+        "props": {
+          "text": "Open Components Demo"
+        },
+        "modifiers": [
+          { "type": "fillMaxWidth" }
+        ],
+        "actions": [
+          { "type": "navigate", "target": "components_demo" }
+        ]
+      }
+    ]
+  }
+}

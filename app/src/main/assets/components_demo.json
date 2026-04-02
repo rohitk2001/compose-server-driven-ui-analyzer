@@ -1,0 +1,173 @@
+{
+  "id": "components_demo",
+  "title": "Components Demo",
+  "root": {
+    "id": "components_demo_root",
+    "type": "column",
+    "props": {
+      "scrollable": "true"
+    },
+    "modifiers": [
+      { "type": "padding", "value": "16" },
+      { "type": "fillMaxSize" }
+    ],
+    "children": [
+      {
+        "id": "components_title",
+        "type": "text",
+        "props": {
+          "text": "Components Demo"
+        }
+      },
+      {
+        "id": "components_subtitle",
+        "type": "text",
+        "props": {
+          "text": "This screen showcases nested rows, cards, text, and spacers."
+        },
+        "modifiers": [
+          { "type": "paddingTop", "value": "8" }
+        ]
+      },
+      {
+        "id": "space_before_profile_card",
+        "type": "spacer",
+        "props": {
+          "height": "16"
+        }
+      },
+      {
+        "id": "profile_card",
+        "type": "card",
+        "children": [
+          {
+            "id": "profile_name",
+            "type": "text",
+            "props": {
+              "text": "Rohit Khandelwal"
+            }
+          },
+          {
+            "id": "profile_role",
+            "type": "text",
+            "props": {
+              "text": "Android Developer building SDUI with Compose"
+            },
+            "modifiers": [
+              { "type": "paddingTop", "value": "6" }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "space_before_stats_row",
+        "type": "spacer",
+        "props": {
+          "height": "16"
+        }
+      },
+      {
+        "id": "stats_row",
+        "type": "row",
+        "children": [
+          {
+            "id": "stat_card_1",
+            "type": "card",
+            "children": [
+              {
+                "id": "stat_card_1_title",
+                "type": "text",
+                "props": {
+                  "text": "Screens"
+                }
+              },
+              {
+                "id": "stat_card_1_value",
+                "type": "text",
+                "props": {
+                  "text": "3"
+                },
+                "modifiers": [
+                  { "type": "paddingTop", "value": "4" }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "stat_card_2",
+            "type": "card",
+            "children": [
+              {
+                "id": "stat_card_2_title",
+                "type": "text",
+                "props": {
+                  "text": "Renderer"
+                }
+              },
+              {
+                "id": "stat_card_2_value",
+                "type": "text",
+                "props": {
+                  "text": "Recursive"
+                },
+                "modifiers": [
+                  { "type": "paddingTop", "value": "4" }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "space_before_info_card",
+        "type": "spacer",
+        "props": {
+          "height": "16"
+        }
+      },
+      {
+        "id": "info_card",
+        "type": "card",
+        "children": [
+          {
+            "id": "info_card_title",
+            "type": "text",
+            "props": {
+              "text": "Why this matters"
+            }
+          },
+          {
+            "id": "info_card_body",
+            "type": "text",
+            "props": {
+              "text": "A richer component palette makes a server-driven UI engine more reusable and realistic."
+            },
+            "modifiers": [
+              { "type": "paddingTop", "value": "6" }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "space_before_components_back_button",
+        "type": "spacer",
+        "props": {
+          "height": "16"
+        }
+      },
+      {
+        "id": "components_back_button",
+        "type": "button",
+        "props": {
+          "text": "Back to Home"
+        },
+        "modifiers": [
+          { "type": "fillMaxWidth" }
+        ],
+        "actions": [
+          { "type": "navigate", "target": "home" }
+        ]
+      }
+    ]
+  }
+}

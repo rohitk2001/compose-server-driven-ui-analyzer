@@ -1,0 +1,385 @@
+{
+  "id": "lazy_demo",
+  "title": "Lazy Demo",
+  "root": {
+    "id": "lazy_demo_root",
+    "type": "column",
+    "props": {
+      "scrollable": "true"
+    },
+    "modifiers": [
+      { "type": "padding", "value": "16" },
+      { "type": "fillMaxSize" }
+    ],
+    "children": [
+      {
+        "id": "lazy_demo_title",
+        "type": "text",
+        "props": {
+          "text": "Lazy Containers Demo"
+        }
+      },
+      {
+        "id": "lazy_demo_subtitle",
+        "type": "text",
+        "props": {
+          "text": "This screen showcases LazyRow and LazyColumn rendering from JSON."
+        },
+        "modifiers": [
+          { "type": "paddingTop", "value": "8" }
+        ]
+      },
+      {
+        "id": "space_before_lazy_row",
+        "type": "spacer",
+        "props": {
+          "height": "16"
+        }
+      },
+      {
+        "id": "lazy_tags_row",
+        "type": "lazyRow",
+        "children": [
+          {
+            "id": "tag_item_1",
+            "type": "card",
+            "children": [
+              {
+                "id": "tag_text_1",
+                "type": "text",
+                "props": {
+                  "text": "Compose"
+                }
+              }
+            ]
+          },
+          {
+            "id": "tag_item_2",
+            "type": "card",
+            "children": [
+              {
+                "id": "tag_text_2",
+                "type": "text",
+                "props": {
+                  "text": "SDUI"
+                }
+              }
+            ]
+          },
+          {
+            "id": "tag_item_3",
+            "type": "card",
+            "children": [
+              {
+                "id": "tag_text_3",
+                "type": "text",
+                "props": {
+                  "text": "LazyRow"
+                }
+              }
+            ]
+          },
+          {
+            "id": "tag_item_4",
+            "type": "card",
+            "children": [
+              {
+                "id": "tag_text_4",
+                "type": "text",
+                "props": {
+                  "text": "Performance"
+                }
+              }
+            ]
+          },
+          {
+            "id": "tag_item_5",
+            "type": "card",
+            "children": [
+              {
+                "id": "tag_text_5",
+                "type": "text",
+                "props": {
+                  "text": "Android"
+                }
+              }
+            ]
+          },
+          {
+            "id": "tag_item_6",
+            "type": "card",
+            "children": [
+              {
+                "id": "tag_text_6",
+                "type": "text",
+                "props": {
+                  "text": "Runtime"
+                }
+              }
+            ]
+          },
+          {
+            "id": "tag_item_7",
+            "type": "card",
+            "children": [
+              {
+                "id": "tag_text_7",
+                "type": "text",
+                "props": {
+                  "text": "Metrics"
+                }
+              }
+            ]
+          },
+          {
+            "id": "tag_item_8",
+            "type": "card",
+            "children": [
+              {
+                "id": "tag_text_8",
+                "type": "text",
+                "props": {
+                  "text": "LazyColumn"
+                }
+              }
+            ]
+          },
+          {
+            "id": "tag_item_9",
+            "type": "card",
+            "children": [
+              {
+                "id": "tag_text_9",
+                "type": "text",
+                "props": {
+                  "text": "LazyRow"
+                }
+              }
+            ]
+          },
+          {
+            "id": "tag_item_10",
+            "type": "card",
+            "children": [
+              {
+                "id": "tag_text_10",
+                "type": "text",
+                "props": {
+                  "text": "State"
+                }
+              }
+            ]
+          },
+          {
+            "id": "tag_item_11",
+            "type": "card",
+            "children": [
+              {
+                "id": "tag_text_11",
+                "type": "text",
+                "props": {
+                  "text": "JSON"
+                }
+              }
+            ]
+          },
+          {
+            "id": "tag_item_12",
+            "type": "card",
+            "children": [
+              {
+                "id": "tag_text_12",
+                "type": "text",
+                "props": {
+                  "text": "Renderer"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "space_before_lazy_column",
+        "type": "spacer",
+        "props": {
+          "height": "16"
+        }
+      },
+      {
+        "id": "lazy_cards_list",
+        "type": "lazyColumn",
+        "modifiers": [
+          { "type": "fillMaxWidth" },
+          { "type": "height", "value": "200" }
+        ],
+        "children": [
+          {
+            "id": "feature_card_1",
+            "type": "card",
+            "children": [
+              {
+                "id": "feature_card_1_title",
+                "type": "text",
+                "props": {
+                  "text": "Fast screen bootstrap"
+                }
+              },
+              {
+                "id": "feature_card_1_body",
+                "type": "text",
+                "props": {
+                  "text": "Measure how long JSON-based screens take to load and render."
+                },
+                "modifiers": [
+                  { "type": "paddingTop", "value": "6" }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "feature_card_2",
+            "type": "card",
+            "children": [
+              {
+                "id": "feature_card_2_title",
+                "type": "text",
+                "props": {
+                  "text": "Scalable lists"
+                }
+              },
+              {
+                "id": "feature_card_2_body",
+                "type": "text",
+                "props": {
+                  "text": "Lazy containers help avoid eagerly composing long lists."
+                },
+                "modifiers": [
+                  { "type": "paddingTop", "value": "6" }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "feature_card_3",
+            "type": "card",
+            "children": [
+              {
+                "id": "feature_card_3_title",
+                "type": "text",
+                "props": {
+                  "text": "Metrics overlay"
+                }
+              },
+              {
+                "id": "feature_card_3_body",
+                "type": "text",
+                "props": {
+                  "text": "Track node count, parse time, first render, and interactions."
+                },
+                "modifiers": [
+                  { "type": "paddingTop", "value": "6" }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "feature_card_4",
+            "type": "card",
+            "children": [
+              {
+                "id": "feature_card_4_title",
+                "type": "text",
+                "props": {
+                  "text": "Server-driven flexibility"
+                }
+              },
+              {
+                "id": "feature_card_4_body",
+                "type": "text",
+                "props": {
+                  "text": "Update screens by changing JSON definitions instead of rebuilding layouts."
+                },
+                "modifiers": [
+                  { "type": "paddingTop", "value": "6" }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "feature_card_5",
+            "type": "card",
+            "children": [
+              {
+                "id": "feature_card_5_title",
+                "type": "text",
+                "props": {
+                  "text": "Bounded lazy viewport"
+                }
+              },
+              {
+                "id": "feature_card_5_body",
+                "type": "text",
+                "props": {
+                  "text": "LazyColumn is height-constrained here so surrounding controls remain visible."
+                },
+                "modifiers": [
+                  { "type": "paddingTop", "value": "6" }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "feature_card_6",
+            "type": "card",
+            "children": [
+              {
+                "id": "feature_card_6_title",
+                "type": "text",
+                "props": {
+                  "text": "Compose-friendly structure"
+                }
+              },
+              {
+                "id": "feature_card_6_body",
+                "type": "text",
+                "props": {
+                  "text": "Server-defined trees are rendered recursively with Compose building blocks."
+                },
+                "modifiers": [
+                  { "type": "paddingTop", "value": "6" }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "space_before_back_button",
+        "type": "spacer",
+        "props": {
+          "height": "16"
+        }
+      },
+      {
+        "id": "lazy_demo_back_button",
+        "type": "button",
+        "props": {
+          "text": "Back to Home"
+        },
+        "modifiers": [
+          { "type": "fillMaxWidth" }
+        ],
+        "actions": [
+          { "type": "navigate", "target": "home" }
+        ]
+      },
+      {
+        "id": "bottom_safe_space",
+        "type": "spacer",
+        "props": {
+          "height": "40"
+        }
+      }
+    ]
+  }
+}
