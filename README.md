@@ -19,15 +19,22 @@ Jetpack Compose Android project that renders screens from JSON and includes a ru
 - Text input bound to dynamic state
 - Live text binding preview
 
+<img src="home.png" alt="Home screen" width="300"/>
+
 ### Lazy Demo
 
 - `LazyRow` and `LazyColumn` rendered from JSON
 - Lazy item activity surfaced in the runtime analyzer
 
+
+<img src="lazy.png" alt="Lazy demo" width="300"/>
+
 ### Components Demo
 
 - Nested `Column`, `Row`, `Card`, `Spacer`, `Text`, and `Button`
 - Shows richer layout composition from the same rendering engine
+
+<img src="components.png" alt="Components demo" width="300"/>
 
 ## Runtime Analyzer
 
